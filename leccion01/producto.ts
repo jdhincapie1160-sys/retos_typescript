@@ -8,7 +8,7 @@ interface Producto {
 }
 
 // Producto con todos los campos
-const productoFull: Producto = {
+const producto1: Producto = {
   id: 1,
   nombre: "Laptop Gamer Pro",
   precio: 1500,
@@ -17,7 +17,7 @@ const productoFull: Producto = {
 };
 
 // Producto solo con obligatorios
-const productoBasico: Producto = {
+const producto_Basico: Producto = {
   id: 2,
   nombre: "Mouse Inalámbrico",
   precio: 25
@@ -45,5 +45,5 @@ function imprimirTicket(p: Producto): void {
 }
 
 console.log("=== DETALLE DE VENTA ===");
-imprimirTicket(productoFull);
+imprimirTicket(producto1);
 imprimirTicket(productoBasico);
